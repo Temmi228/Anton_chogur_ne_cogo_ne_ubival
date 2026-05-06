@@ -1,0 +1,43 @@
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+
+
+
+body {
+    background-color: #2A5D5A;
+}
+
+h1 {
+    background-color: #311313;
+    color: white;
+    text-align: center;
+    width: 300px;
+    margin: 10px 10px 30px 615px;
+    padding: 10px 20px 10px 20px;
+}
+
+.g {
+   margin: auto;
+    border: 5px solid red;
+    width: 500px;
+}
+
+
+
+.w {
+  margin: auto;
+  padding: 20px 20px 20px 20px;
+  border: 15px solid black;
+  background-color: #1FE8B7;
+}
+
+.o {
+  margin: auto;
+  padding: 20px 20px 20px 20px;
+  border: 15px solid black;
+  background-color: #1FE8B7;
+}
